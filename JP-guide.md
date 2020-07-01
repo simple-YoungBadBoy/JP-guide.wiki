@@ -6,7 +6,9 @@
 
 + 经过测试，必须要美卡和日卡，国卡的朋友可能都会支付失败。
 
-+shipping的数据都不能留空，如果你是礼品卡，那ExpMonth/ExpYear/CvNumber就填个0
++ shipping的数据都不能留空，如果你是礼品卡，那ExpMonth/ExpYear/CvNumber就填个0
+
++ 下面有和US/UK不同的，我将会粗体标示出，如果跑过US/UK的朋友可以着重关注粗体。
 
 + 依次填写以下信息
     - 1、Site: 如果您想跑Nike JP，填写JP。如果您想跑Nike US，填写US；如果您想跑Nike GB，填写GB。
@@ -37,7 +39,7 @@
 ![shippingState对应表](https://cdn.discordapp.com/attachments/726438889539108944/727799388994404402/unknown.png)
 `(shippingState对应表)`
 
-+ 测试测试截图
++ 测试截图
 
 ![](https://cdn.discordapp.com/attachments/726438889539108944/727797294497529856/unknown.png)
 
