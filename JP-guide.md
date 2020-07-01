@@ -27,15 +27,14 @@
     - 16、ShippingAddress2:填写您的邮寄地址2。如果没有，请填写0。
     - 17、**ShippingAddress3：填写district。**
     - 18、ShippingCity:填写您邮寄地址的城市。
-    - 19、**ShippingState:填写您邮寄地址所在的地方，下图是对应表。**
-
-![](https://cdn.discordapp.com/attachments/726438889539108944/727799388994404402/unknown.png)
-
+    - 19、**ShippingState:填写您邮寄地址所在的地方，下面有是对应表。一定要对应上**
     - 20、ShippingPostalCode:填写您的邮编。
     - 21、ShippingPhoneNumber:填写您的地址的电话号码。
     - 22、Email:填写您的邮箱。
 	
 `**后面的billing，如果没有可以不填写。填写方法与shipping相同。`
+
+![shippingState对应表](https://cdn.discordapp.com/attachments/726438889539108944/727799388994404402/unknown.png)
 
 + 测试测试截图
 
