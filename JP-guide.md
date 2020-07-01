@@ -1,0 +1,34 @@
+## JP guide
+
++ JP的设置，和US/EU基本相同，就多一个ShippingAddress3
+
++ **不能使用日语作为地址,必须要英文，否则将会出现未知错误。**
+
++ 依次填写以下信息
+    - 1、Site: 如果您想跑Nike US，填写US；如果您想跑Nike GB，填写GB。
+    - 2、Sku: 填写商品的SKU，如CK3022-004。
+    - 3、Size: 填写商品的尺码，如5,5.5,6。请注意，无论是Nike US还是GB，此处都是US码。如果是商品是童鞋，需要在尺码后加Y，如3.5Y。
+    - 4、Quantity: 填写需要加车的数量，如1。
+    - 5、TaskNumber: 填写您想跑的任务数，如1。
+    - 6、UserName: 填写您的Nike账号。
+    - 7、PassWord: 填写您的Nike账号密码。
+    - 8、ShippingFirstName:填写收件人名。
+    - 9、ShippingLastName:填写收件人姓。
+    - 10、AccountNumber:填写您的卡号。如果是信用卡，正常填写即可。如果是礼品卡，格式为19位卡号|六位pin码，中间的分隔符是|。例如：1234123412341234234|123123。您最多可以在一个订单中使用10张礼品卡，每张礼品卡用,分隔，例如1234123412341234234|123123,1234123412341234234|123123
+    - 11、ExpMonth:填写您的卡的过期月，如08。
+    - 12、ExpYear:填写您的卡的过期年，如2021。
+    - 13、CvNumber:填写您的卡的安全码，如123。
+    - 14、CardType:填写您的卡的种类，如MasterCard,Visa,Amex。如果您使用的是礼品卡，请填giftcard。
+    - 15、ShippingAddress1:填写您的邮寄地址1。
+    - 16、ShippingAddress2:填写您的邮寄地址2。如果没有，请填写0。
+	- 17、**ShippingAddress3：填写您的邮寄地址3。如果没有，请填写0。**
+    - 18、ShippingCity:填写您邮寄地址的城市。
+    - 19、ShippingState:填写您邮寄地址所在的州。US请填写简称，如OR，PA。GB请填写0。
+    - 20、ShippingPostalCode:填写您的邮编。
+    - 21、ShippingPhoneNumber:填写您的地址的电话号码。
+    - 22、Email:填写您的邮箱。
+	
+`**后面的billing，如果没有可以不填写。填写方法与shipping相同。`
+
+
+
