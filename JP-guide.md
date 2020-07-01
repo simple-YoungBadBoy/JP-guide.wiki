@@ -9,9 +9,9 @@
 +shipping的数据都不能留空，如果你是礼品卡，那ExpMonth/ExpYear/CvNumber就填个0
 
 + 依次填写以下信息
-    - 1、Site: 如果您想跑Nike US，填写US；如果您想跑Nike GB，填写GB。如果您想跑Nike JP，填写JP。
+    - 1、Site: 如果您想跑Nike JP，填写JP。如果您想跑Nike US，填写US；如果您想跑Nike GB，填写GB。
     - 2、Sku: 填写商品的SKU，如CK3022-004。
-    - 3、Size: 填写商品的尺码，如5,5.5,6。请注意，无论是Nike US还是GB，此处都是US码。如果是商品是童鞋，需要在尺码后加Y，如3.5Y。
+    - 3、Size: 填写商品的尺码，如5,5.5,6。请注意，无论是Nike JP/US还是GB，此处都是US码。如果是商品是童鞋，需要在尺码后加Y，如3.5Y。
     - 4、Quantity: 填写需要加车的数量，如1。
     - 5、TaskNumber: 填写您想跑的任务数，如1。
     - 6、UserName: 填写您的Nike账号。
@@ -27,7 +27,7 @@
     - 16、ShippingAddress2:填写您的邮寄地址2。如果没有，请填写0。
     - 17、**ShippingAddress3：填写district。**
     - 18、ShippingCity:填写您邮寄地址的城市。
-    - 19、**ShippingState:填写您邮寄地址所在的地方，下面有是对应表。一定要对应上**
+    - 19、**ShippingState:填写您邮寄地址所在地的编码，下面有对应表。一定要对应上，如果你的state是Hokkaido，那就填 JP-01**
     - 20、ShippingPostalCode:填写您的邮编。
     - 21、ShippingPhoneNumber:填写您的地址的电话号码。
     - 22、Email:填写您的邮箱。
