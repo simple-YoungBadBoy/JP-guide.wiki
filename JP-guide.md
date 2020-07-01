@@ -6,8 +6,10 @@
 
 + 经过测试，必须要美卡和日卡，国卡的朋友可能都会支付失败。
 
++shipping的数据都不能留空，如果你是礼品卡，那ExpMonth/ExpYear/CvNumber就填个0
+
 + 依次填写以下信息
-    - 1、Site: 如果您想跑Nike US，填写US；如果您想跑Nike GB，填写GB。
+    - 1、Site: 如果您想跑Nike US，填写US；如果您想跑Nike GB，填写GB。如果您想跑Nike JP，填写JP。
     - 2、Sku: 填写商品的SKU，如CK3022-004。
     - 3、Size: 填写商品的尺码，如5,5.5,6。请注意，无论是Nike US还是GB，此处都是US码。如果是商品是童鞋，需要在尺码后加Y，如3.5Y。
     - 4、Quantity: 填写需要加车的数量，如1。
@@ -23,9 +25,12 @@
     - 14、CardType:填写您的卡的种类，如MasterCard,Visa,Amex。如果您使用的是礼品卡，请填giftcard。
     - 15、ShippingAddress1:填写您的邮寄地址1。
     - 16、ShippingAddress2:填写您的邮寄地址2。如果没有，请填写0。
-	- 17、**ShippingAddress3：填写您的邮寄地址3。如果没有，请填写0。**
+    - 17、**ShippingAddress3：填写district。**
     - 18、ShippingCity:填写您邮寄地址的城市。
-    - 19、ShippingState:填写您邮寄地址所在的州。US请填写简称，如OR，PA。GB请填写0。
+    - 19、**ShippingState:填写您邮寄地址所在的地方，下图是对应表。**
+
+![](https://cdn.discordapp.com/attachments/726438889539108944/727799388994404402/unknown.png)
+
     - 20、ShippingPostalCode:填写您的邮编。
     - 21、ShippingPhoneNumber:填写您的地址的电话号码。
     - 22、Email:填写您的邮箱。
