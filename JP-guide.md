@@ -35,6 +35,7 @@
 `**后面的billing，如果没有可以不填写。填写方法与shipping相同。`
 
 ![shippingState对应表](https://cdn.discordapp.com/attachments/726438889539108944/727799388994404402/unknown.png)
+`(shippingState对应表)`
 
 + 测试测试截图
 
