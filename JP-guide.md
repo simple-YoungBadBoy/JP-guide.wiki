@@ -4,6 +4,8 @@
 
 + **不能使用日语作为地址,必须要英文，否则将会出现未知错误。**
 
++ 经过测试，必须要美卡和日卡，国卡的朋友可能都会支付失败。
+
 + 依次填写以下信息
     - 1、Site: 如果您想跑Nike US，填写US；如果您想跑Nike GB，填写GB。
     - 2、Sku: 填写商品的SKU，如CK3022-004。
@@ -30,5 +32,15 @@
 	
 `**后面的billing，如果没有可以不填写。填写方法与shipping相同。`
 
++ 测试测试截图
+![](https://cdn.discordapp.com/attachments/726438889539108944/727797294497529856/unknown.png)
+
+![](https://cdn.discordapp.com/attachments/726438889539108944/727797426555060264/unknown.png)
+
++ 保存好任务后，打开Mixer，选择8，启动任务
+
+![](https://cdn.discordapp.com/attachments/726438889539108944/727797638837174353/unknown.png)
+
+`因为我这里使用的是假卡，所以支付失败，大家可以自行去测试。`
 
 
